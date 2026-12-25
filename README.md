@@ -25,6 +25,8 @@ I am a **19-year-old Full-Stack Software Engineer** and cloud infrastructure arc
 - 🛡️ **Certifications:**
   - **Software Engineering Certification** — *IBM*
   - **Google Cybersecurity Certificate** — *Google*
+  - **Introduction to Critical Infrastructure Protection (ICIP)** — *OPSWAT Academy*
+  - **Certified Information Systems Security Professional (CISSP)** — *In preparation*
 - 🤝 **Engineering Culture & Personal Skills:** Strong technical **communication**, rapid **adaptability** to new codebases, and proactive **team/open-source contribution**.
 
 <br clear="both"/>
@@ -33,22 +35,17 @@ I am a **19-year-old Full-Stack Software Engineer** and cloud infrastructure arc
 
 ### 🛠️ Animated Tech Stack & Cloud Ecosystem
 
-<!-- Part 1: Standalone Keyframe Animated Icons -->
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
-</div>
-
-<br/>
-
-<!-- Part 2: Full-Stack & Cloud Ecosystem Animated SVG Cards -->
+<!-- Part 1: Tech Stack Icons -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,nestjs,nextjs,tailwind,postgresql,cloudflare,vercel,git,cpanel,linux&theme=dark&perline=7" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=ts,js,go,react,nodejs,express,nestjs,nextjs,tailwind,postgres,mongodb,redis,prisma,docker,cloudflare,vercel,aws,nginx,git,github,postman,linux&theme=dark&perline=11" alt="Tech Stack" />
   </a>
+</p>
+
+<!-- Part 2: Hono.js and cPanel Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Hono.js-E36002?style=for-the-badge&logo=hono&logoColor=white" alt="Hono.js" />
+  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
 </p>
 
 <!-- Part 3: Animated Typing Pill for Hono.js & Cloud Architecture -->
